@@ -3,162 +3,202 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Beranda • Ompreng MBG Indonesia</title>
+  <meta name="theme-color" content="#176b4d">
+  <title>Ompreng MBG | Sistem Pengelolaan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
 <body>
-  <div class="app-wrapper">
-    <header class="app-header">
-      <div class="brand">
-        <img src="logo-bgn.png" alt="Logo BGN" class="brand-logo">
-        <div class="brand-text">
-          <span class="brand-name">Ompreng MBG <span class="brand-country">Indonesia</span></span>
-          <span class="brand-tag">Sistem Pencatatan Peminjaman &amp; Pengembalian</span>
+  <!-- ================= LOGIN ================= -->
+  <div id="login-screen" class="login-screen">
+    <div class="login-art">
+      <div class="brand-mark logo-slot round">
+        <img src="assets/logo-anda.png" alt="Logo" onerror="this.style.display='none'">
+        <span>LOGO</span>
+      </div>
+      <span class="eyebrow">PROGRAM MAKAN BERGIZI GRATIS</span>
+      <h1>Pengelolaan Ompreng Jadi Lebih Mudah.</h1>
+      <p>Platform pencatatan peminjaman, pengembalian, dan jadwal pengambilan ompreng sekolah.</p>
+      <div class="login-art-bottom">OMPRENG MBG INDONESIA <span>•</span> 2026</div>
+    </div>
+    <div class="login-panel">
+      <div class="mobile-brand">
+        <span class="mobile-logo logo-slot round">
+          <img src="assets/logo-anda.png" alt="Logo" onerror="this.style.display='none'">
+          <span>LOGO</span>
+        </span>
+        Ompreng MBG
+      </div>
+      <div class="login-card">
+        <div class="login-icon">🔐</div>
+        <p class="eyebrow green">SELAMAT DATANG</p>
+        <h2>Masuk ke akun</h2>
+        <p class="muted">Gunakan akun petugas atau pengguna untuk melanjutkan.</p>
+        <form id="login-form">
+          <label>Username<input id="login-user" autocomplete="username" placeholder="Masukkan username" required></label>
+          <label>Password<input id="login-pass" type="password" autocomplete="current-password" placeholder="Masukkan password" required></label>
+          <p id="login-error" class="error"></p>
+          <button class="btn primary full" type="submit"><span class="button-symbol">✓</span> Masuk ke aplikasi</button>
+        </form>
+        <div class="demo-box">
+          <strong>Akun untuk mencoba</strong>
+          <div><span>Petugas</span><code>admin</code><code>admin123</code></div>
+          <div><span>Pengguna</span><code>siswa</code><code>siswa123</code></div>
         </div>
       </div>
-      <div class="header-user">
-        <div class="user-avatar" id="user-avatar-text">U</div>
-        <div class="user-info">
-          <span class="user-name" id="display-name">Pengguna MBG</span>
-          <span class="user-role" id="display-role">Akses Terverifikasi</span>
-        </div>
-        <a href="login.html" class="btn-logout" title="Keluar">🚪</a>
-      </div>
-    </header>
-
-    <!-- Semua menu lengkap terbuka untuk semua role -->
-    <nav class="app-nav" id="main-nav">
-      <a href="index.html" class="nav-link active">Beranda</a>
-      <a href="jadwal.html" class="nav-link">Jadwal</a>
-      <a href="peminjaman.html" class="nav-link">Peminjaman</a>
-      <a href="pengembalian.html" class="nav-link">Pengembalian</a>
-      <a href="riwayat.html" class="nav-link">Riwayat</a>
-    </nav>
-
-    <main class="app-main">
-      <section class="hero">
-        <div class="hero-content">
-          <span class="hero-badge">🇮🇩 Program MBG Indonesia</span>
-          <h1>Selamat Datang! 👋</h1>
-          <p class="hero-desc">
-            Catat peminjaman &amp; pengembalian ompreng MBG dengan mudah, rapi, dan terdata.
-            Tidak perlu lagi tulis manual di buku.
-          </p>
-          <div class="hero-actions">
-            <a href="peminjaman.html" class="btn btn-primary">➕ Catat Peminjaman</a>
-            <a href="pengembalian.html" class="btn btn-secondary">↩️ Catat Pengembalian</a>
-          </div>
-        </div>
-        <div class="hero-illustration" aria-hidden="true">🥡</div>
-      </section>
-
-      <section class="card">
-        <div class="card-header">
-          <h2>ℹ️ Informasi Pengambilan Ompreng</h2>
-        </div>
-        <div class="detail-box" style="margin: 0; background: #fff8e6; border-color: #f5d78e;">
-          <div class="detail-grid">
-            <div>
-              <span class="detail-label">Lokasi Pengambilan</span>
-              <span class="detail-value" style="color: #a25e1a;">📍 Depan Sarpras Lantai 1</span>
-            </div>
-            <div>
-              <span class="detail-label">Jam Pengambilan</span>
-              <span class="detail-value" style="color: #a25e1a;">⏰ 09:00 WIB</span>
-            </div>
-            <div>
-              <span class="detail-label">Catatan</span>
-              <span class="detail-value" style="color: #a25e1a;">Silakan menuju lokasi sesuai jadwal kelas Anda.</span>
-            </div>
-          </div>
-        </div>
-        <div class="form-actions" style="margin-top: 16px;">
-          <a href="jadwal.html" class="btn btn-primary">📅 Lihat Jadwal Kelas Saya</a>
-        </div>
-      </section>
-
-      <section class="stats-grid">
-        <div class="stat-card">
-          <div class="stat-icon stat-icon-blue">📦</div>
-          <div class="stat-body">
-            <span class="stat-value" id="stat-total">0</span>
-            <span class="stat-label">Total Ompreng</span>
-          </div>
-        </div>
-        <div class="stat-card">
-          <div class="stat-icon stat-icon-orange">📤</div>
-          <div class="stat-body">
-            <span class="stat-value" id="stat-dipinjam">0</span>
-            <span class="stat-label">Sedang Dipinjam</span>
-          </div>
-        </div>
-        <div class="stat-card">
-          <div class="stat-icon stat-icon-green">✅</div>
-          <div class="stat-body">
-            <span class="stat-value" id="stat-tersedia">0</span>
-            <span class="stat-label">Tersedia di Dapur</span>
-          </div>
-        </div>
-        <div class="stat-card">
-          <div class="stat-icon stat-icon-purple">📋</div>
-          <div class="stat-body">
-            <span class="stat-value" id="stat-transaksi">0</span>
-            <span class="stat-label">Total Transaksi</span>
-          </div>
-        </div>
-      </section>
-
-      <section class="card">
-        <div class="card-header">
-          <h2>⏳ Ompreng Belum Kembali</h2>
-          <a href="riwayat.html" class="link-view-all">Lihat Semua →</a>
-        </div>
-        <div class="table-wrapper">
-          <table class="data-table">
-            <thead>
-              <tr>
-                <th>Nama Penerima</th>
-                <th>Kelas/Jabatan</th>
-                <th>Jumlah</th>
-                <th>Waktu Pinjam</th>
-                <th>Status</th>
-              </tr>
-            </thead>
-            <tbody id="tabel-peminjaman-aktif">
-              <tr><td colspan="5" class="empty-state">Belum ada peminjaman aktif.</td></tr>
-            </tbody>
-          </table>
-        </div>
-      </section>
-
-      <section class="card">
-        <div class="card-header">
-          <h2>⚡ Menu Cepat</h2>
-        </div>
-        <div class="quick-menu">
-          <a href="peminjaman.html" class="quick-item">
-            <div class="quick-icon">📝</div>
-            <div class="quick-label">Catat Peminjaman</div>
-          </a>
-          <a href="pengembalian.html" class="quick-item">
-            <div class="quick-icon">🔄</div>
-            <div class="quick-label">Catat Pengembalian</div>
-          </a>
-          <a href="riwayat.html" class="quick-item">
-            <div class="quick-icon">📊</div>
-            <div class="quick-label">Lihat Laporan</div>
-          </a>
-        </div>
-      </section>
-    </main>
-
-    <footer class="app-footer">
-      <p>© 2025 <strong>Ompreng MBG Indonesia</strong> • Kelompok 4 • XI RPL 1</p>
-    </footer>
+      <p class="login-foot">project kelompok 5- smks brantas 2026</p>
+    </div>
   </div>
 
+  <!-- ================= APP ================= -->
+  <div id="app" class="app hidden">
+    <aside class="sidebar" id="sidebar">
+      <div class="side-brand">
+        <div class="brand-mark small logo-slot round">
+          <img src="assets/logo-anda.png" alt="Logo" onerror="this.style.display='none'">
+          <span>LOGO</span>
+        </div>
+        <div><b>Ompreng MBG</b><small>INDONESIA</small></div>
+      </div>
+      <div class="side-caption">MENU UTAMA</div>
+      <nav id="nav">
+        <button class="nav-item active" data-page="dashboard"><span>▦</span> Dashboard</button>
+        <button class="nav-item" data-page="jadwal"><span>▤</span> Jadwal Pengambilan</button>
+        <button class="nav-item admin-only" data-page="peminjaman"><span>＋</span> Peminjaman</button>
+        <button class="nav-item admin-only" data-page="pengembalian"><span>↩</span> Pengembalian</button>
+        <button class="nav-item admin-only" data-page="riwayat"><span>◷</span> Riwayat Transaksi</button>
+        <button class="nav-item" data-page="about"><span>ⓘ</span> Tentang Aplikasi</button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="help-card"><div>💡</div><b>Butuh bantuan?</b><p>Hubungi petugas MBG sekolah jika mengalami kendala.</p></div>
+      </div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <button id="menu-toggle" class="menu-toggle" aria-label="Buka menu">☰</button>
+        <div><div class="top-kicker">SISTEM PENGELOLAAN MBG</div><div class="top-title" id="page-title">Dashboard</div></div>
+        <div class="top-user">
+          <div class="avatar" id="avatar">A</div>
+          <div class="user-meta"><b id="user-name">Admin</b><small id="user-role">Petugas</small></div>
+          <button id="logout-btn" class="logout-top" type="button" title="Keluar dari akun">⏻ Keluar</button>
+        </div>
+      </header>
+
+      <div class="content">
+        <!-- DASHBOARD -->
+        <section class="page active" id="page-dashboard">
+          <div class="welcome-banner">
+            <div><span class="welcome-tag">🇮🇩 PROGRAM MBG INDONESIA</span><h1 id="welcome-title">Selamat datang kembali!</h1><p>Kelola data ompreng sekolah dengan lebih praktis, tertata, dan transparan.</p></div>
+            <div class="banner-illustration">🥡</div>
+          </div>
+          <div class="section-heading"><div><h2>Ringkasan Data</h2><p>Informasi terkini pengelolaan ompreng.</p></div><span class="date-chip" id="today-label"></span></div>
+          <div class="stats">
+            <article class="stat-card"><div class="stat-top"><span>Total Ompreng</span><i class="stat-icon mint">▣</i></div><strong id="stat-total">300</strong><small>Jumlah inventaris</small></article>
+            <article class="stat-card"><div class="stat-top"><span>Sedang Dipinjam</span><i class="stat-icon amber">↗</i></div><strong id="stat-borrowed">0</strong><small>Belum dikembalikan</small></article>
+            <article class="stat-card"><div class="stat-top"><span>Tersedia</span><i class="stat-icon blue">✓</i></div><strong id="stat-available">300</strong><small>Siap digunakan</small></article>
+            <article class="stat-card"><div class="stat-top"><span>Total Transaksi</span><i class="stat-icon purple">▤</i></div><strong id="stat-transactions">0</strong><small>Seluruh pencatatan</small></article>
+          </div>
+          <div class="dashboard-grid">
+            <article class="panel">
+              <div class="panel-heading"><div><h3>Peminjaman Aktif</h3><p>Daftar ompreng yang belum kembali.</p></div><button class="text-btn admin-only" data-goto="riwayat">Lihat riwayat →</button></div>
+              <div class="table-wrap"><table><thead><tr><th>PENERIMA</th><th>KELAS</th><th>JUMLAH</th><th>TANGGAL</th><th>STATUS</th></tr></thead><tbody id="active-table"></tbody></table></div>
+            </article>
+            <article class="panel info-panel">
+              <div class="panel-heading"><div><h3>Informasi Pengambilan</h3><p>Lokasi dan waktu pengambilan.</p></div><span class="info-symbol">📍</span></div>
+              <div class="info-line"><small>LOKASI</small><b>Depan Sarpras Lantai 1</b></div>
+              <div class="info-line"><small>WAKTU</small><b>09.00 WIB</b></div>
+              <div class="info-note">Silakan datang sesuai jadwal kelas dan ikuti arahan petugas.</div>
+              <button class="btn outline full" data-goto="jadwal">Lihat jadwal kelas →</button>
+            </article>
+          </div>
+        </section>
+
+        <!-- JADWAL -->
+        <section class="page" id="page-jadwal">
+          <div class="page-intro"><span class="eyebrow green">JADWAL DISTRIBUSI</span><h1>Jadwal Pengambilan Ompreng</h1><p>Jadwal pengambilan berdasarkan tingkat kelas dan jurusan.</p></div>
+          <div class="filter-row">
+            <div class="search-box">⌕ <input id="schedule-search" placeholder="Cari kelas atau jurusan..."></div>
+            <select id="class-filter"><option value="">Semua kelas</option><option>X</option><option>XI</option><option>XII</option></select>
+          </div>
+          <article class="panel"><div class="table-wrap"><table><thead><tr><th>WAKTU</th><th>KELAS</th><th>JURUSAN</th><th>LOKASI</th><th>STATUS</th></tr></thead><tbody id="schedule-table"></tbody></table></div></article>
+          <p class="footnote">* Jadwal mengikuti data contoh. Sesuaikan dengan jadwal sekolah sebenarnya.</p>
+        </section>
+
+        <!-- PEMINJAMAN -->
+        <section class="page" id="page-peminjaman">
+          <div class="page-intro"><span class="eyebrow green">PENCATATAN BARU</span><h1>Tambah Peminjaman</h1><p>Masukkan data penerima dan jumlah ompreng yang dipinjam.</p></div>
+          <div class="form-layout">
+            <article class="panel form-panel">
+              <h3>Formulir Peminjaman</h3>
+              <p class="muted">Pastikan data yang dimasukkan sudah benar.</p>
+              <form id="borrow-form" class="data-form">
+                <label>Nama penerima<input id="borrow-name" placeholder="Contoh: Andi Saputra" required></label>
+                <div class="two-col">
+                  <label>Kelas<select id="borrow-class" required><option value="">Pilih kelas</option><option>X</option><option>XI</option><option>XII</option></select></label>
+                  <label>Jurusan<select id="borrow-major" required><option value="">Pilih jurusan</option><option>RPL</option><option>DKV</option><option>Kuliner</option><option>Busana</option><option>Permesinan</option><option>Otomotif</option><option>Kelistrikan</option></select></label>
+                </div>
+                <div class="two-col">
+                  <label>Jumlah ompreng<input id="borrow-qty" type="number" min="1" max="300" placeholder="Masukkan jumlah" required></label>
+                  <label>Tanggal peminjaman<input id="borrow-date" type="date" required></label>
+                </div>
+                <label>Catatan (opsional)<textarea id="borrow-note" rows="3" placeholder="Tambahkan keterangan jika diperlukan"></textarea></label>
+                <div class="form-actions"><button class="btn primary" type="submit">＋ Simpan Peminjaman</button><button class="btn light" type="reset">Reset</button></div>
+              </form>
+            </article>
+            <aside class="panel side-note">
+              <div class="note-icon">📋</div>
+              <h3>Periksa sebelum menyimpan</h3>
+              <ul><li>Nama penerima harus jelas.</li><li>Pastikan kelas dan jurusan sesuai.</li><li>Jumlah tidak boleh melebihi stok.</li><li>Ompreng tercatat sebagai belum kembali.</li></ul>
+              <div class="stock-box"><small>STOK TERSEDIA</small><b id="form-stock">300 ompreng</b></div>
+            </aside>
+          </div>
+        </section>
+
+        <!-- PENGEMBALIAN -->
+        <section class="page" id="page-pengembalian">
+          <div class="page-intro"><span class="eyebrow green">PEMBARUAN STOK</span><h1>Pengembalian Ompreng</h1><p>Pilih transaksi peminjaman yang akan dikembalikan.</p></div>
+          <article class="panel">
+            <div class="panel-heading"><div><h3>Daftar Belum Kembali</h3><p>Klik proses untuk mencatat pengembalian.</p></div></div>
+            <div class="table-wrap"><table><thead><tr><th>PENERIMA</th><th>KELAS / JURUSAN</th><th>JUMLAH</th><th>TANGGAL PINJAM</th><th>AKSI</th></tr></thead><tbody id="return-table"></tbody></table></div>
+          </article>
+        </section>
+
+        <!-- RIWAYAT -->
+        <section class="page" id="page-riwayat">
+          <div class="page-intro"><span class="eyebrow green">ARSIP DATA</span><h1>Riwayat Transaksi</h1><p>Pantau seluruh aktivitas peminjaman dan pengembalian.</p></div>
+          <div class="filter-row">
+            <div class="search-box">⌕ <input id="history-search" placeholder="Cari nama, kelas, jurusan..."></div>
+            <select id="status-filter"><option value="">Semua status</option><option value="Dipinjam">Dipinjam</option><option value="Dikembalikan">Dikembalikan</option></select>
+            <button id="print-btn" class="btn outline">▧ Cetak laporan</button>
+          </div>
+          <article class="panel"><div class="table-wrap"><table><thead><tr><th>NAMA</th><th>KELAS / JURUSAN</th><th>JUMLAH</th><th>TANGGAL PINJAM</th><th>TANGGAL KEMBALI</th><th>STATUS</th></tr></thead><tbody id="history-table"></tbody></table></div></article>
+        </section>
+
+        <!-- ABOUT -->
+        <section class="page" id="page-about">
+          <div class="about-hero">
+            <div class="brand-mark logo-slot round">
+              <img src="assets/logo-anda.png" alt="Logo" onerror="this.style.display='none'">
+              <span>LOGO</span>
+            </div>
+            <span class="eyebrow">TENTANG KAMI</span>
+            <h1>Ompreng MBG Indonesia</h1>
+            <p>Sistem Pencatatan Peminjaman & Pengembalian Ompreng</p>
+          </div>
+          <div class="about-grid">
+            <article class="panel"><h3>Tentang Aplikasi</h3><p>Ompreng MBG Indonesia merupakan aplikasi pencatatan peminjaman dan pengembalian ompreng untuk membantu petugas mengelola data dengan lebih rapi. Aplikasi ini dikembangkan sebagai proyek kelompok kelas XI RPL 1.</p><p>Fitur: ringkasan stok, jadwal pengambilan, pencatatan peminjaman, pengembalian, dan riwayat transaksi.</p></article>
+            <article class="panel"><h3>Informasi Proyek</h3><div class="about-detail"><span>Kelompok</span><b>Kelompok 5</b></div><div class="about-detail"><span>Kelas</span><b>XI RPL 1</b></div><div class="about-detail"><span>Tahun</span><b>2026</b></div><div class="about-detail"><span>Program</span><b>MBG Indonesia</b></div></article>
+          </div>
+          <article class="panel"><h3>Tujuan Aplikasi</h3><p>Mengurangi pencatatan manual, memudahkan pengecekan jumlah ompreng, dan membantu petugas mengetahui transaksi aktif maupun selesai.</p></article>
+        </section>
+      </div>
+      <footer>project kelompok 5- smks brantas 2026</footer>
+    </main>
+  </div>
   <div id="toast" class="toast"></div>
-  <script src="script.js"></script>
+  <script src="app.js"></script>
 </body>
 </html>
